@@ -1,0 +1,97 @@
+{
+  "tracks": [
+    {
+      "id": "track-drums",
+      "name": "Tame Drums",
+      "instrument": "drums",
+      "volume": 0.9,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#3b82f6"
+    },
+    {
+      "id": "track-bass",
+      "name": "Fuzz Bass",
+      "instrument": "synth",
+      "volume": 0.85,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#10b981"
+    },
+    {
+      "id": "track-solo",
+      "name": "Glitch Solo",
+      "instrument": "synth",
+      "volume": 0.8,
+      "pan": 0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#f59e0b"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-drums-disco",
+      "trackId": "track-drums",
+      "start": 0,
+      "length": 4,
+      "notes": [
+        { "pitch": 36, "start": 0, "duration": 0.2, "velocity": 1 },
+        { "pitch": 36, "start": 1, "duration": 0.2, "velocity": 1 },
+        { "pitch": 36, "start": 2, "duration": 0.2, "velocity": 1 },
+        { "pitch": 36, "start": 3, "duration": 0.2, "velocity": 1 },
+        { "pitch": 38, "start": 1, "duration": 0.2, "velocity": 0.9 },
+        { "pitch": 38, "start": 3, "duration": 0.2, "velocity": 0.9 },
+        { "pitch": 42, "start": 0, "duration": 0.1, "velocity": 0.7 },
+        { "pitch": 42, "start": 0.5, "duration": 0.1, "velocity": 0.6 },
+        { "pitch": 42, "start": 1, "duration": 0.1, "velocity": 0.7 },
+        { "pitch": 42, "start": 1.5, "duration": 0.1, "velocity": 0.6 },
+        { "pitch": 42, "start": 2, "duration": 0.1, "velocity": 0.7 },
+        { "pitch": 42, "start": 2.5, "duration": 0.1, "velocity": 0.6 },
+        { "pitch": 42, "start": 3, "duration": 0.1, "velocity": 0.7 },
+        { "pitch": 42, "start": 3.5, "duration": 0.1, "velocity": 0.6 }
+      ]
+    },
+    {
+      "id": "region-bass-line",
+      "trackId": "track-bass",
+      "start": 0,
+      "length": 4,
+      "notes": [
+        { "pitch": 41, "start": 0, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 41, "start": 0.5, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 41, "start": 1, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 41, "start": 1.5, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 39, "start": 2, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 39, "start": 2.5, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 39, "start": 3, "duration": 0.4, "velocity": 0.8 },
+        { "pitch": 39, "start": 3.5, "duration": 0.4, "velocity": 0.8 }
+      ]
+    },
+    {
+      "id": "region-solo-melody",
+      "trackId": "track-solo",
+      "start": 0,
+      "length": 4,
+      "notes": [
+        { "pitch": 65, "start": 0, "duration": 0.2, "velocity": 0.9 },
+        { "pitch": 65, "start": 0.25, "duration": 0.2, "velocity": 0.7 },
+        { "pitch": 65, "start": 0.5, "duration": 0.4, "velocity": 0.9 },
+        { "pitch": 68, "start": 1.25, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 67, "start": 1.5, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 65, "start": 1.75, "duration": 0.5, "velocity": 0.9 },
+        { "pitch": 63, "start": 2.5, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 65, "start": 2.75, "duration": 0.2, "velocity": 0.9 },
+        { "pitch": 60, "start": 3.25, "duration": 0.6, "velocity": 0.7 }
+      ]
+    }
+  ],
+  "tempo": 125,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "midnight",
+  "pixelsPerBeat": 60,
+  "pianoRollPixelsPerBeat": 100
+}

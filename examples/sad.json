@@ -1,0 +1,124 @@
+{
+  "tracks": [
+    {
+      "id": "track-kick",
+      "name": "Lonely Kick",
+      "instrument": "drums",
+      "volume": 0.75,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#1e293b"
+    },
+    {
+      "id": "track-hats",
+      "name": "Soft Hats",
+      "instrument": "drums",
+      "volume": 0.45,
+      "pan": 0.15,
+      "muted": false,
+      "solo": false,
+      "color": "#475569"
+    },
+    {
+      "id": "track-bass",
+      "name": "Falling Bass",
+      "instrument": "synth",
+      "volume": 0.65,
+      "pan": -0.05,
+      "muted": false,
+      "solo": false,
+      "color": "#0f766e"
+    },
+    {
+      "id": "track-pad",
+      "name": "Cold Pad",
+      "instrument": "synth",
+      "volume": 0.5,
+      "pan": 0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#64748b"
+    },
+    {
+      "id": "track-lead",
+      "name": "Broken Lead",
+      "instrument": "synth",
+      "volume": 0.55,
+      "pan": 0.2,
+      "muted": false,
+      "solo": false,
+      "color": "#94a3b8"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-kick",
+      "trackId": "track-kick",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 36, "start": 0, "duration": 0.25, "velocity": 0.9 },
+        { "pitch": 36, "start": 2, "duration": 0.25, "velocity": 0.85 },
+        { "pitch": 36, "start": 4, "duration": 0.25, "velocity": 0.9 },
+        { "pitch": 36, "start": 6, "duration": 0.25, "velocity": 0.85 }
+      ]
+    },
+    {
+      "id": "region-hats",
+      "trackId": "track-hats",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 42, "start": 1.5, "duration": 0.1, "velocity": 0.3 },
+        { "pitch": 42, "start": 3.5, "duration": 0.1, "velocity": 0.32 },
+        { "pitch": 42, "start": 5.5, "duration": 0.1, "velocity": 0.3 },
+        { "pitch": 42, "start": 7.5, "duration": 0.1, "velocity": 0.32 }
+      ]
+    },
+    {
+      "id": "region-bass",
+      "trackId": "track-bass",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 33, "start": 0.5, "duration": 1.5, "velocity": 0.6 },
+        { "pitch": 31, "start": 2.5, "duration": 1.5, "velocity": 0.58 },
+        { "pitch": 29, "start": 4.5, "duration": 1.5, "velocity": 0.55 },
+        { "pitch": 31, "start": 6.5, "duration": 1.0, "velocity": 0.52 }
+      ]
+    },
+    {
+      "id": "region-pad",
+      "trackId": "track-pad",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 57, "start": 0, "duration": 4, "velocity": 0.35 },
+        { "pitch": 60, "start": 0, "duration": 4, "velocity": 0.32 },
+        { "pitch": 64, "start": 0, "duration": 4, "velocity": 0.3 },
+
+        { "pitch": 55, "start": 4, "duration": 4, "velocity": 0.34 },
+        { "pitch": 59, "start": 4, "duration": 4, "velocity": 0.31 },
+        { "pitch": 62, "start": 4, "duration": 4, "velocity": 0.29 }
+      ]
+    },
+    {
+      "id": "region-lead",
+      "trackId": "track-lead",
+      "start": 4,
+      "length": 4,
+      "notes": [
+        { "pitch": 72, "start": 0, "duration": 1.5, "velocity": 0.45 },
+        { "pitch": 71, "start": 1.5, "duration": 1.0, "velocity": 0.42 },
+        { "pitch": 69, "start": 2.75, "duration": 1.0, "velocity": 0.4 }
+      ]
+    }
+  ],
+  "tempo": 110,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "midnight",
+  "pixelsPerBeat": 40,
+  "pianoRollPixelsPerBeat": 80
+}

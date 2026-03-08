@@ -1,0 +1,125 @@
+{
+  "tracks": [
+    {
+      "id": "track-mario-lead",
+      "name": "8-bit Lead",
+      "instrument": "synth",
+      "volume": 0.8,
+      "pan": 0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#ef4444"
+    },
+    {
+      "id": "track-mario-bass",
+      "name": "8-bit Bass",
+      "instrument": "synth",
+      "volume": 0.7,
+      "pan": -0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#22c55e"
+    },
+    {
+      "id": "track-mario-coin",
+      "name": "FX",
+      "instrument": "synth",
+      "volume": 0.6,
+      "pan": 0.3,
+      "muted": false,
+      "solo": false,
+      "color": "#eab308"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-intro-lead",
+      "trackId": "track-mario-lead",
+      "start": 0,
+      "length": 4,
+      "notes": [
+        { "pitch": 76, "start": 0.0, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 76, "start": 0.5, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 76, "start": 1.0, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 72, "start": 1.5, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 76, "start": 2.0, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 79, "start": 3.0, "duration": 0.4, "velocity": 0.9 },
+        { "pitch": 67, "start": 4.0, "duration": 0.4, "velocity": 0.8 }
+      ]
+    },
+    {
+      "id": "region-main-theme",
+      "trackId": "track-mario-lead",
+      "start": 5,
+      "length": 8,
+      "notes": [
+        { "pitch": 72, "start": 0.0, "duration": 0.3, "velocity": 0.8 },
+        { "pitch": 67, "start": 1.0, "duration": 0.3, "velocity": 0.8 },
+        { "pitch": 64, "start": 2.0, "duration": 0.3, "velocity": 0.8 },
+        
+        { "pitch": 69, "start": 3.0, "duration": 0.3, "velocity": 0.8 },
+        { "pitch": 71, "start": 3.5, "duration": 0.3, "velocity": 0.8 },
+        { "pitch": 70, "start": 4.0, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 69, "start": 4.5, "duration": 0.3, "velocity": 0.8 },
+
+        { "pitch": 67, "start": 5.25, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 76, "start": 5.75, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 79, "start": 6.25, "duration": 0.2, "velocity": 0.8 },
+        
+        { "pitch": 81, "start": 7.0, "duration": 0.3, "velocity": 0.8 },
+        { "pitch": 77, "start": 7.5, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 79, "start": 8.0, "duration": 0.3, "velocity": 0.8 }
+      ]
+    },
+    {
+      "id": "region-intro-bass",
+      "trackId": "track-mario-bass",
+      "start": 0,
+      "length": 4,
+      "notes": [
+        { "pitch": 50, "start": 0.0, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 50, "start": 0.5, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 50, "start": 1.0, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 50, "start": 1.5, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 50, "start": 2.0, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 55, "start": 3.0, "duration": 0.4, "velocity": 0.7 },
+        { "pitch": 43, "start": 4.0, "duration": 0.4, "velocity": 0.7 }
+      ]
+    },
+    {
+      "id": "region-main-bass",
+      "trackId": "track-mario-bass",
+      "start": 5,
+      "length": 8,
+      "notes": [
+        { "pitch": 48, "start": 0.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 43, "start": 1.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 40, "start": 2.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 45, "start": 3.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 47, "start": 3.5, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 46, "start": 4.0, "duration": 0.2, "velocity": 0.6 },
+        { "pitch": 45, "start": 4.5, "duration": 0.3, "velocity": 0.6 },
+        
+        { "pitch": 48, "start": 6.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 55, "start": 7.0, "duration": 0.3, "velocity": 0.6 },
+        { "pitch": 52, "start": 8.0, "duration": 0.3, "velocity": 0.6 }
+      ]
+    },
+    {
+      "id": "region-coin-sound",
+      "trackId": "track-mario-coin",
+      "start": 6,
+      "length": 2,
+      "notes": [
+         { "pitch": 83, "start": 0.0, "duration": 0.1, "velocity": 0.5 },
+         { "pitch": 88, "start": 0.1, "duration": 0.4, "velocity": 0.5 }
+      ]
+    }
+  ],
+  "tempo": 180,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "retro",
+  "pixelsPerBeat": 50,
+  "pianoRollPixelsPerBeat": 80
+}

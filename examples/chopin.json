@@ -1,0 +1,65 @@
+{
+  "tracks": [
+    {
+      "id": "track-chopin-piano-rh",
+      "name": "Funeral Melody",
+      "instrument": "piano",
+      "volume": 0.8,
+      "pan": 0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#1e293b"
+    },
+    {
+      "id": "track-chopin-piano-lh",
+      "name": "The Toll",
+      "instrument": "piano",
+      "volume": 0.7,
+      "pan": -0.1,
+      "muted": false,
+      "solo": false,
+      "color": "#0f172a"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-melody",
+      "trackId": "track-chopin-piano-rh",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 58, "start": 4.0, "duration": 0.75, "velocity": 0.6 },
+        { "pitch": 58, "start": 4.75, "duration": 0.25, "velocity": 0.4 },
+        { "pitch": 58, "start": 5.0, "duration": 1.0, "velocity": 0.6 },
+        { "pitch": 58, "start": 6.0, "duration": 0.75, "velocity": 0.6 },
+        { "pitch": 58, "start": 6.75, "duration": 0.25, "velocity": 0.4 },
+        { "pitch": 61, "start": 7.0, "duration": 1.0, "velocity": 0.7 },
+        { "pitch": 61, "start": 8.0, "duration": 0.75, "velocity": 0.6 },
+        { "pitch": 61, "start": 8.75, "duration": 0.25, "velocity": 0.4 },
+        { "pitch": 58, "start": 9.0, "duration": 2.0, "velocity": 0.5 }
+      ]
+    },
+    {
+      "id": "region-accompaniment",
+      "trackId": "track-chopin-piano-lh",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 34, "start": 0.0, "duration": 1.0, "velocity": 0.5 },
+        { "pitch": 46, "start": 1.0, "duration": 1.0, "velocity": 0.4 },
+        { "pitch": 34, "start": 2.0, "duration": 1.0, "velocity": 0.5 },
+        { "pitch": 46, "start": 3.0, "duration": 1.0, "velocity": 0.4 },
+        { "pitch": 34, "start": 4.0, "duration": 1.0, "velocity": 0.5 },
+        { "pitch": 46, "start": 5.0, "duration": 1.0, "velocity": 0.4 },
+        { "pitch": 34, "start": 6.0, "duration": 1.0, "velocity": 0.5 },
+        { "pitch": 46, "start": 7.0, "duration": 1.0, "velocity": 0.4 }
+      ]
+    }
+  ],
+  "tempo": 54,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "dracula",
+  "pixelsPerBeat": 60,
+  "pianoRollPixelsPerBeat": 120
+}

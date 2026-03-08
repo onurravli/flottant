@@ -1,0 +1,97 @@
+{
+  "tracks": [
+    {
+      "id": "track-rh",
+      "name": "Right Hand",
+      "instrument": "piano",
+      "volume": 0.85,
+      "pan": 0.2,
+      "muted": false,
+      "solo": false,
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "track-lh",
+      "name": "Left Hand",
+      "instrument": "piano",
+      "volume": 0.75,
+      "pan": -0.2,
+      "muted": false,
+      "solo": false,
+      "color": "#475569"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-theme-a",
+      "trackId": "track-rh",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 58, "start": 0.0, "duration": 0.75, "velocity": 0.7 },
+        { "pitch": 58, "start": 0.75, "duration": 0.25, "velocity": 0.5 },
+        { "pitch": 58, "start": 1.0, "duration": 0.75, "velocity": 0.75 },
+        { "pitch": 58, "start": 1.75, "duration": 0.25, "velocity": 0.55 },
+        
+        { "pitch": 58, "start": 2.0, "duration": 0.75, "velocity": 0.8 },
+        { "pitch": 58, "start": 2.75, "duration": 0.25, "velocity": 0.6 },
+        { "pitch": 61, "start": 3.0, "duration": 0.75, "velocity": 0.85 },
+        { "pitch": 61, "start": 3.75, "duration": 0.25, "velocity": 0.65 },
+
+        { "pitch": 61, "start": 4.0, "duration": 0.75, "velocity": 0.85 },
+        { "pitch": 61, "start": 4.75, "duration": 0.25, "velocity": 0.65 },
+        { "pitch": 58, "start": 5.0, "duration": 0.75, "velocity": 0.8 },
+        { "pitch": 58, "start": 5.75, "duration": 0.25, "velocity": 0.6 },
+
+        { "pitch": 58, "start": 6.0, "duration": 0.75, "velocity": 0.75 },
+        { "pitch": 58, "start": 6.75, "duration": 0.25, "velocity": 0.55 },
+        { "pitch": 58, "start": 7.0, "duration": 1.0, "velocity": 0.7 }
+      ]
+    },
+    {
+      "id": "region-chords",
+      "trackId": "track-lh",
+      "start": 0,
+      "length": 8,
+      "notes": [
+        { "pitch": 34, "start": 0.0, "duration": 0.9, "velocity": 0.6 },
+        { "pitch": 46, "start": 0.0, "duration": 0.9, "velocity": 0.5 },
+        { "pitch": 49, "start": 0.0, "duration": 0.9, "velocity": 0.5 },
+        
+        { "pitch": 34, "start": 1.0, "duration": 0.9, "velocity": 0.55 },
+        { "pitch": 46, "start": 1.0, "duration": 0.9, "velocity": 0.45 },
+        { "pitch": 49, "start": 1.0, "duration": 0.9, "velocity": 0.45 },
+
+        { "pitch": 34, "start": 2.0, "duration": 0.9, "velocity": 0.6 },
+        { "pitch": 46, "start": 2.0, "duration": 0.9, "velocity": 0.5 },
+        { "pitch": 49, "start": 2.0, "duration": 0.9, "velocity": 0.5 },
+
+        { "pitch": 34, "start": 3.0, "duration": 0.9, "velocity": 0.55 },
+        { "pitch": 46, "start": 3.0, "duration": 0.9, "velocity": 0.45 },
+        { "pitch": 49, "start": 3.0, "duration": 0.9, "velocity": 0.45 },
+
+        { "pitch": 29, "start": 4.0, "duration": 0.9, "velocity": 0.6 },
+        { "pitch": 41, "start": 4.0, "duration": 0.9, "velocity": 0.5 },
+        { "pitch": 44, "start": 4.0, "duration": 0.9, "velocity": 0.5 },
+
+        { "pitch": 29, "start": 5.0, "duration": 0.9, "velocity": 0.55 },
+        { "pitch": 41, "start": 5.0, "duration": 0.9, "velocity": 0.45 },
+        { "pitch": 44, "start": 5.0, "duration": 0.9, "velocity": 0.45 },
+
+        { "pitch": 34, "start": 6.0, "duration": 0.9, "velocity": 0.6 },
+        { "pitch": 46, "start": 6.0, "duration": 0.9, "velocity": 0.5 },
+        { "pitch": 49, "start": 6.0, "duration": 0.9, "velocity": 0.5 },
+
+        { "pitch": 34, "start": 7.0, "duration": 0.9, "velocity": 0.55 },
+        { "pitch": 46, "start": 7.0, "duration": 0.9, "velocity": 0.45 },
+        { "pitch": 49, "start": 7.0, "duration": 0.9, "velocity": 0.45 }
+      ]
+    }
+  ],
+  "tempo": 50,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "midnight",
+  "pixelsPerBeat": 50,
+  "pianoRollPixelsPerBeat": 100
+}

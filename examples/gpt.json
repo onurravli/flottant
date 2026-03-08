@@ -1,0 +1,403 @@
+{
+  "tracks": [
+    {
+      "id": "track-kick",
+      "name": "Deep Kick",
+      "instrument": "drums",
+      "volume": 0.92,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#2563eb"
+    },
+    {
+      "id": "track-clap",
+      "name": "Wide Clap",
+      "instrument": "drums",
+      "volume": 0.72,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#f97316"
+    },
+    {
+      "id": "track-hats",
+      "name": "Groove Hats",
+      "instrument": "drums",
+      "volume": 0.62,
+      "pan": 0.12,
+      "muted": false,
+      "solo": false,
+      "color": "#22c55e"
+    },
+    {
+      "id": "track-perc",
+      "name": "Tick Perc",
+      "instrument": "drums",
+      "volume": 0.55,
+      "pan": -0.18,
+      "muted": false,
+      "solo": false,
+      "color": "#ec4899"
+    },
+    {
+      "id": "track-bass",
+      "name": "Rolling Bass",
+      "instrument": "synth",
+      "volume": 0.86,
+      "pan": -0.05,
+      "muted": false,
+      "solo": false,
+      "color": "#10b981"
+    },
+    {
+      "id": "track-chords",
+      "name": "Minor Chords",
+      "instrument": "synth",
+      "volume": 0.68,
+      "pan": -0.08,
+      "muted": false,
+      "solo": false,
+      "color": "#a855f7"
+    },
+    {
+      "id": "track-pad",
+      "name": "Air Pad",
+      "instrument": "synth",
+      "volume": 0.52,
+      "pan": 0.08,
+      "muted": false,
+      "solo": false,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "track-arp",
+      "name": "Neon Arp",
+      "instrument": "synth",
+      "volume": 0.58,
+      "pan": 0.22,
+      "muted": false,
+      "solo": false,
+      "color": "#f59e0b"
+    },
+    {
+      "id": "track-hook",
+      "name": "Pluck Hook",
+      "instrument": "synth",
+      "volume": 0.64,
+      "pan": 0.05,
+      "muted": false,
+      "solo": false,
+      "color": "#eab308"
+    },
+    {
+      "id": "track-fx",
+      "name": "Riser / Noise FX",
+      "instrument": "synth",
+      "volume": 0.5,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#64748b"
+    },
+    {
+      "id": "track-master",
+      "name": "Master Markers",
+      "instrument": "synth",
+      "volume": 0.2,
+      "pan": 0,
+      "muted": false,
+      "solo": false,
+      "color": "#111827"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-kick-a",
+      "trackId": "track-kick",
+      "start": 0,
+      "length": 16,
+      "notes": [
+        { "pitch": 36, "start": 0, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 1, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 2, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 3, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 4, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 5, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 6, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 7, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 8, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 9, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 10, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 11, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 12, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 13, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 14, "duration": 0.25, "velocity": 1.0 },
+        { "pitch": 36, "start": 15, "duration": 0.25, "velocity": 1.0 }
+      ]
+    },
+    {
+      "id": "region-clap-a",
+      "trackId": "track-clap",
+      "start": 0,
+      "length": 16,
+      "notes": [
+        { "pitch": 39, "start": 1, "duration": 0.2, "velocity": 0.75 },
+        { "pitch": 39, "start": 3, "duration": 0.2, "velocity": 0.78 },
+        { "pitch": 39, "start": 5, "duration": 0.2, "velocity": 0.76 },
+        { "pitch": 39, "start": 7, "duration": 0.2, "velocity": 0.8 },
+        { "pitch": 39, "start": 9, "duration": 0.2, "velocity": 0.75 },
+        { "pitch": 39, "start": 11, "duration": 0.2, "velocity": 0.78 },
+        { "pitch": 39, "start": 13, "duration": 0.2, "velocity": 0.76 },
+        { "pitch": 39, "start": 15, "duration": 0.2, "velocity": 0.82 }
+      ]
+    },
+    {
+      "id": "region-hats-intro",
+      "trackId": "track-hats",
+      "start": 0,
+      "length": 16,
+      "notes": [
+        { "pitch": 42, "start": 0.5, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 42, "start": 1.5, "duration": 0.1, "velocity": 0.36 },
+        { "pitch": 42, "start": 2.5, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 42, "start": 3.5, "duration": 0.1, "velocity": 0.37 },
+        { "pitch": 42, "start": 4.5, "duration": 0.1, "velocity": 0.36 },
+        { "pitch": 42, "start": 5.5, "duration": 0.1, "velocity": 0.38 },
+        { "pitch": 42, "start": 6.5, "duration": 0.1, "velocity": 0.36 },
+        { "pitch": 42, "start": 7.5, "duration": 0.1, "velocity": 0.39 },
+        { "pitch": 42, "start": 8.5, "duration": 0.1, "velocity": 0.38 },
+        { "pitch": 42, "start": 9.5, "duration": 0.1, "velocity": 0.4 },
+        { "pitch": 42, "start": 10.5, "duration": 0.1, "velocity": 0.39 },
+        { "pitch": 42, "start": 11.5, "duration": 0.1, "velocity": 0.41 },
+        { "pitch": 42, "start": 12.5, "duration": 0.1, "velocity": 0.4 },
+        { "pitch": 42, "start": 13.5, "duration": 0.1, "velocity": 0.42 },
+        { "pitch": 42, "start": 14.5, "duration": 0.1, "velocity": 0.41 },
+        { "pitch": 42, "start": 15.5, "duration": 0.1, "velocity": 0.43 }
+      ]
+    },
+    {
+      "id": "region-hats-groove",
+      "trackId": "track-hats",
+      "start": 16,
+      "length": 16,
+      "notes": [
+        { "pitch": 42, "start": 0.5, "duration": 0.1, "velocity": 0.55 },
+        { "pitch": 42, "start": 1.0, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 42, "start": 1.5, "duration": 0.1, "velocity": 0.6 },
+        { "pitch": 42, "start": 2.5, "duration": 0.1, "velocity": 0.52 },
+        { "pitch": 42, "start": 3.0, "duration": 0.1, "velocity": 0.34 },
+        { "pitch": 42, "start": 3.5, "duration": 0.1, "velocity": 0.62 },
+        { "pitch": 42, "start": 4.5, "duration": 0.1, "velocity": 0.56 },
+        { "pitch": 42, "start": 5.0, "duration": 0.1, "velocity": 0.36 },
+        { "pitch": 42, "start": 5.5, "duration": 0.1, "velocity": 0.6 },
+        { "pitch": 42, "start": 6.5, "duration": 0.1, "velocity": 0.53 },
+        { "pitch": 42, "start": 7.0, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 42, "start": 7.5, "duration": 0.1, "velocity": 0.63 },
+        { "pitch": 46, "start": 2.75, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 46, "start": 6.75, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 46, "start": 10.75, "duration": 0.1, "velocity": 0.35 },
+        { "pitch": 46, "start": 14.75, "duration": 0.1, "velocity": 0.35 }
+      ]
+    },
+    {
+      "id": "region-perc-a",
+      "trackId": "track-perc",
+      "start": 8,
+      "length": 16,
+      "notes": [
+        { "pitch": 75, "start": 0.25, "duration": 0.08, "velocity": 0.35 },
+        { "pitch": 75, "start": 1.25, "duration": 0.08, "velocity": 0.33 },
+        { "pitch": 75, "start": 2.25, "duration": 0.08, "velocity": 0.36 },
+        { "pitch": 75, "start": 3.25, "duration": 0.08, "velocity": 0.34 },
+        { "pitch": 75, "start": 4.25, "duration": 0.08, "velocity": 0.36 },
+        { "pitch": 75, "start": 5.25, "duration": 0.08, "velocity": 0.34 },
+        { "pitch": 75, "start": 6.25, "duration": 0.08, "velocity": 0.37 },
+        { "pitch": 75, "start": 7.25, "duration": 0.08, "velocity": 0.35 },
+        { "pitch": 74, "start": 8.75, "duration": 0.1, "velocity": 0.25 },
+        { "pitch": 74, "start": 10.75, "duration": 0.1, "velocity": 0.25 },
+        { "pitch": 74, "start": 12.75, "duration": 0.1, "velocity": 0.25 },
+        { "pitch": 74, "start": 14.75, "duration": 0.1, "velocity": 0.25 }
+      ]
+    },
+    {
+      "id": "region-bass-a",
+      "trackId": "track-bass",
+      "start": 16,
+      "length": 16,
+      "notes": [
+        { "pitch": 36, "start": 0.75, "duration": 0.25, "velocity": 0.85 },
+        { "pitch": 36, "start": 1.25, "duration": 0.25, "velocity": 0.6 },
+        { "pitch": 36, "start": 1.75, "duration": 0.25, "velocity": 0.82 },
+        { "pitch": 36, "start": 2.75, "duration": 0.25, "velocity": 0.84 },
+        { "pitch": 36, "start": 3.25, "duration": 0.25, "velocity": 0.62 },
+        { "pitch": 36, "start": 3.75, "duration": 0.25, "velocity": 0.88 },
+        { "pitch": 36, "start": 4.75, "duration": 0.25, "velocity": 0.85 },
+        { "pitch": 36, "start": 5.25, "duration": 0.25, "velocity": 0.6 },
+        { "pitch": 36, "start": 5.75, "duration": 0.25, "velocity": 0.82 },
+        { "pitch": 36, "start": 6.75, "duration": 0.25, "velocity": 0.84 },
+        { "pitch": 36, "start": 7.25, "duration": 0.25, "velocity": 0.62 },
+        { "pitch": 36, "start": 7.75, "duration": 0.25, "velocity": 0.9 },
+        { "pitch": 36, "start": 8.75, "duration": 0.25, "velocity": 0.85 },
+        { "pitch": 36, "start": 9.25, "duration": 0.25, "velocity": 0.6 },
+        { "pitch": 36, "start": 9.75, "duration": 0.25, "velocity": 0.82 },
+        { "pitch": 36, "start": 10.75, "duration": 0.25, "velocity": 0.86 },
+        { "pitch": 36, "start": 11.25, "duration": 0.25, "velocity": 0.62 },
+        { "pitch": 36, "start": 11.75, "duration": 0.25, "velocity": 0.9 },
+        { "pitch": 36, "start": 12.75, "duration": 0.25, "velocity": 0.85 },
+        { "pitch": 36, "start": 13.25, "duration": 0.25, "velocity": 0.6 },
+        { "pitch": 36, "start": 13.75, "duration": 0.25, "velocity": 0.82 },
+        { "pitch": 36, "start": 14.75, "duration": 0.25, "velocity": 0.86 },
+        { "pitch": 36, "start": 15.25, "duration": 0.25, "velocity": 0.62 },
+        { "pitch": 36, "start": 15.75, "duration": 0.25, "velocity": 0.95 }
+      ]
+    },
+    {
+      "id": "region-chords-a",
+      "trackId": "track-chords",
+      "start": 24,
+      "length": 16,
+      "notes": [
+        { "pitch": 57, "start": 0, "duration": 4, "velocity": 0.55 },
+        { "pitch": 60, "start": 0, "duration": 4, "velocity": 0.52 },
+        { "pitch": 64, "start": 0, "duration": 4, "velocity": 0.5 },
+
+        { "pitch": 55, "start": 4, "duration": 4, "velocity": 0.55 },
+        { "pitch": 58, "start": 4, "duration": 4, "velocity": 0.52 },
+        { "pitch": 62, "start": 4, "duration": 4, "velocity": 0.5 },
+
+        { "pitch": 53, "start": 8, "duration": 4, "velocity": 0.55 },
+        { "pitch": 57, "start": 8, "duration": 4, "velocity": 0.52 },
+        { "pitch": 60, "start": 8, "duration": 4, "velocity": 0.5 },
+
+        { "pitch": 52, "start": 12, "duration": 4, "velocity": 0.55 },
+        { "pitch": 55, "start": 12, "duration": 4, "velocity": 0.52 },
+        { "pitch": 59, "start": 12, "duration": 4, "velocity": 0.5 }
+      ]
+    },
+    {
+      "id": "region-pad-a",
+      "trackId": "track-pad",
+      "start": 0,
+      "length": 32,
+      "notes": [
+        { "pitch": 52, "start": 0, "duration": 8, "velocity": 0.35 },
+        { "pitch": 55, "start": 0, "duration": 8, "velocity": 0.32 },
+        { "pitch": 59, "start": 0, "duration": 8, "velocity": 0.3 },
+
+        { "pitch": 50, "start": 8, "duration": 8, "velocity": 0.36 },
+        { "pitch": 53, "start": 8, "duration": 8, "velocity": 0.33 },
+        { "pitch": 57, "start": 8, "duration": 8, "velocity": 0.31 },
+
+        { "pitch": 48, "start": 16, "duration": 8, "velocity": 0.36 },
+        { "pitch": 52, "start": 16, "duration": 8, "velocity": 0.33 },
+        { "pitch": 55, "start": 16, "duration": 8, "velocity": 0.31 },
+
+        { "pitch": 47, "start": 24, "duration": 8, "velocity": 0.37 },
+        { "pitch": 50, "start": 24, "duration": 8, "velocity": 0.34 },
+        { "pitch": 54, "start": 24, "duration": 8, "velocity": 0.32 }
+      ]
+    },
+    {
+      "id": "region-arp-a",
+      "trackId": "track-arp",
+      "start": 32,
+      "length": 16,
+      "notes": [
+        { "pitch": 72, "start": 0.0, "duration": 0.2, "velocity": 0.55 },
+        { "pitch": 67, "start": 0.5, "duration": 0.2, "velocity": 0.52 },
+        { "pitch": 64, "start": 1.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 67, "start": 1.5, "duration": 0.2, "velocity": 0.54 },
+
+        { "pitch": 72, "start": 2.0, "duration": 0.2, "velocity": 0.56 },
+        { "pitch": 67, "start": 2.5, "duration": 0.2, "velocity": 0.52 },
+        { "pitch": 64, "start": 3.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 67, "start": 3.5, "duration": 0.2, "velocity": 0.54 },
+
+        { "pitch": 74, "start": 4.0, "duration": 0.2, "velocity": 0.56 },
+        { "pitch": 69, "start": 4.5, "duration": 0.2, "velocity": 0.53 },
+        { "pitch": 65, "start": 5.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 69, "start": 5.5, "duration": 0.2, "velocity": 0.54 },
+
+        { "pitch": 76, "start": 6.0, "duration": 0.2, "velocity": 0.57 },
+        { "pitch": 71, "start": 6.5, "duration": 0.2, "velocity": 0.53 },
+        { "pitch": 67, "start": 7.0, "duration": 0.2, "velocity": 0.51 },
+        { "pitch": 71, "start": 7.5, "duration": 0.2, "velocity": 0.55 },
+
+        { "pitch": 72, "start": 8.0, "duration": 0.2, "velocity": 0.56 },
+        { "pitch": 67, "start": 8.5, "duration": 0.2, "velocity": 0.52 },
+        { "pitch": 64, "start": 9.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 67, "start": 9.5, "duration": 0.2, "velocity": 0.54 },
+
+        { "pitch": 74, "start": 10.0, "duration": 0.2, "velocity": 0.56 },
+        { "pitch": 69, "start": 10.5, "duration": 0.2, "velocity": 0.53 },
+        { "pitch": 65, "start": 11.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 69, "start": 11.5, "duration": 0.2, "velocity": 0.54 },
+
+        { "pitch": 76, "start": 12.0, "duration": 0.2, "velocity": 0.57 },
+        { "pitch": 71, "start": 12.5, "duration": 0.2, "velocity": 0.53 },
+        { "pitch": 67, "start": 13.0, "duration": 0.2, "velocity": 0.51 },
+        { "pitch": 71, "start": 13.5, "duration": 0.2, "velocity": 0.55 },
+
+        { "pitch": 72, "start": 14.0, "duration": 0.2, "velocity": 0.56 },
+        { "pitch": 67, "start": 14.5, "duration": 0.2, "velocity": 0.52 },
+        { "pitch": 64, "start": 15.0, "duration": 0.2, "velocity": 0.5 },
+        { "pitch": 67, "start": 15.5, "duration": 0.2, "velocity": 0.54 }
+      ]
+    },
+    {
+      "id": "region-hook-a",
+      "trackId": "track-hook",
+      "start": 40,
+      "length": 16,
+      "notes": [
+        { "pitch": 76, "start": 0, "duration": 1, "velocity": 0.55 },
+        { "pitch": 74, "start": 1, "duration": 1, "velocity": 0.52 },
+        { "pitch": 72, "start": 2, "duration": 2, "velocity": 0.56 },
+        { "pitch": 71, "start": 4, "duration": 1, "velocity": 0.5 },
+        { "pitch": 72, "start": 5, "duration": 1, "velocity": 0.52 },
+        { "pitch": 74, "start": 6, "duration": 2, "velocity": 0.58 },
+        { "pitch": 72, "start": 8, "duration": 1, "velocity": 0.52 },
+        { "pitch": 71, "start": 9, "duration": 1, "velocity": 0.5 },
+        { "pitch": 69, "start": 10, "duration": 2, "velocity": 0.54 },
+        { "pitch": 71, "start": 12, "duration": 1, "velocity": 0.5 },
+        { "pitch": 72, "start": 13, "duration": 1, "velocity": 0.52 },
+        { "pitch": 74, "start": 14, "duration": 2, "velocity": 0.58 }
+      ]
+    },
+    {
+      "id": "region-fx-riser",
+      "trackId": "track-fx",
+      "start": 28,
+      "length": 16,
+      "notes": [
+        { "pitch": 96, "start": 0, "duration": 8, "velocity": 0.25 },
+        { "pitch": 97, "start": 2, "duration": 8, "velocity": 0.28 },
+        { "pitch": 98, "start": 4, "duration": 8, "velocity": 0.32 },
+        { "pitch": 99, "start": 6, "duration": 8, "velocity": 0.36 },
+        { "pitch": 100, "start": 8, "duration": 4, "velocity": 0.42 },
+        { "pitch": 101, "start": 10, "duration": 4, "velocity": 0.48 },
+        { "pitch": 102, "start": 12, "duration": 4, "velocity": 0.55 },
+        { "pitch": 103, "start": 14, "duration": 2, "velocity": 0.65 }
+      ]
+    },
+    {
+      "id": "region-master-markers",
+      "trackId": "track-master",
+      "start": 0,
+      "length": 64,
+      "notes": [
+        { "pitch": 108, "start": 0, "duration": 0.1, "velocity": 0.2 },
+        { "pitch": 109, "start": 16, "duration": 0.1, "velocity": 0.2 },
+        { "pitch": 110, "start": 32, "duration": 0.1, "velocity": 0.2 },
+        { "pitch": 111, "start": 48, "duration": 0.1, "velocity": 0.2 }
+      ]
+    }
+  ],
+  "tempo": 128,
+  "beatsPerBar": 4,
+  "beatUnit": 4,
+  "theme": "aurora",
+  "pixelsPerBeat": 40,
+  "pianoRollPixelsPerBeat": 80
+}
